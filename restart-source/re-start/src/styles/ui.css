@@ -1,0 +1,89 @@
+/* ---------- logo ---------- */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  font-size: 1.02rem;
+  font-family: var(--font-sans);
+}
+
+.logo--dark {
+  color: var(--cream);
+}
+
+.logo--sm {
+  font-size: 0.92rem;
+}
+
+.logo__mark {
+  position: relative;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #f5f4ed 0%, var(--mint) 35%, #2b5a48 100%);
+  box-shadow: 0 0 18px -2px rgba(184, 243, 210, 0.6);
+  flex: none;
+}
+
+.logo__mark span {
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  border: 1px solid rgba(213, 255, 120, 0.55);
+  border-right-color: transparent;
+  animation: logo-spin 9s linear infinite;
+}
+
+.logo__colon {
+  color: var(--sage);
+  margin: 0 1px;
+}
+
+.logo--dark .logo__colon {
+  color: var(--lime);
+}
+
+@keyframes logo-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- stagger ---------- */
+.stagger-word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.06em;
+}
+
+.stagger-word > span {
+  display: inline-block;
+}
+
+/* ---------- ring ---------- */
+.ring {
+  position: relative;
+  flex: none;
+}
+
+.ring__inner {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.eyebrow--lime {
+  color: #6f8f12;
+}
+
+.on-dark .eyebrow--lime,
+.eyebrow--mint {
+  color: var(--mint);
+}
+
